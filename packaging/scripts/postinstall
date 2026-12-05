@@ -1,0 +1,10 @@
+#!/bin/bash
+set -e
+
+APP_BIN="/Applications/GoCalculator.app/Contents/MacOS/GoCalculator"
+if [ -f "$APP_BIN" ]; then
+    chmod +x "$APP_BIN"
+fi
+
+echo "GoCalculator 1.0 installed successfully to /Applications/GoCalculator.app"
+exit 0
