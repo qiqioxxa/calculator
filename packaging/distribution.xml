@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<installer-gui-script minSpecVersion="1">
+    <title>GoCalculator 1.0</title>
+    <organization>com.kb3</organization>
+    <options customize="never" require-scripts="false"/>
+    <domains enable_localSystem="true"/>
+    <choices-outline>
+        <line choice="default">
+            <line choice="com.kb3.gocalculator"/>
+        </line>
+    </choices-outline>
+    <choice id="default"/>
+    <choice id="com.kb3.gocalculator" visible="false">
+        <pkg-ref id="com.kb3.gocalculator"/>
+    </choice>
+    <pkg-ref id="com.kb3.gocalculator" version="1.0" onConclusion="none">GoCalculator-component.pkg</pkg-ref>
+</installer-gui-script>
